@@ -1,0 +1,107 @@
+*{
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+
+}
+body {
+  font-family: Arial, sans-serif;
+  background: #f4f4f4;
+  margin: 0;
+  padding: 0;
+}
+
+.resume {
+  max-width: 900px;
+  margin: 40px auto;
+  background: #fff;
+  padding: 40px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.2);
+}
+
+header {
+  text-align: center;
+  border-bottom: 2px solid #eee;
+  padding-bottom: 20px;
+  margin-bottom: 30px;
+}
+
+header h1 {
+  margin: 0;
+  font-size: 32px;
+  font-weight: bold;
+}
+
+header h2 {
+  font-size: 16px;
+  color: #555;
+  margin: 5px 0 20px;
+}
+
+.img{
+  width: 10px;
+  height: 10px;
+}
+
+.row {
+  display: flex;
+  justify-content: space-between;
+  margin: 20px 0;
+  flex-wrap: wrap;
+}
+
+.col {
+  width: 48%;
+}
+
+h3 {
+  border-bottom: 2px solid #eee;
+  padding-bottom: 8px;
+  margin-bottom: 15px;
+  font-size: 18px;
+  color: #222;
+}
+
+.section {
+  margin-bottom: 30px;
+}
+
+.job, .edu {
+  margin-bottom: 20px;
+}
+
+.job h4, .edu h4 {
+  margin: 0;
+  font-size: 16px;
+  font-weight: bold;
+  color: #333;
+}
+
+.job span, .edu span {
+  font-size: 13px;
+  color: #777;
+}
+
+ul.skills {
+  list-style: none;
+  padding: 0;
+  columns: 2;
+}
+
+ul.skills li {
+  margin-bottom: 8px;
+}
+
+.awards ul {
+  list-style: none;
+  padding: 0;
+}
+
+.awards li {
+  margin-bottom: 15px;
+}
+
+.awards b {
+  display: block;
+  color: #333;
+}
